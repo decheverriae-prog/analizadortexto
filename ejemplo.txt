@@ -1,0 +1,3 @@
+Hola, Mundo!! Python 3.
+Este es un texto de ejemplo. Repetimos: ejemplo, texto, Python.
+Python es útil. El texto puede ser corto o largo.
